@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products - ShopEasy</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:url("images - Copy.jpg");
+background-size:cover;
+background-attachment:fixed;
+}
+
+/* Navigation Bar */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.8);
+color:white;
+padding:15px 40px;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-size:16px;
+}
+
+nav a:hover{
+color:#ff9800;
+}
+
+/* Product Section */
+
+.products-section{
+padding:50px;
+text-align:center;
+}
+
+.products-section h2{
+color:white;
+font-size:36px;
+margin-bottom:40px;
+}
+
+/* Product Grid */
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+max-width:1200px;
+margin:auto;
+}
+
+/* Product Card */
+
+.product-card{
+background:white;
+border-radius:10px;
+padding:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+transition:transform 0.3s;
+}
+
+.product-card:hover{
+transform:scale(1.05);
+}
+
+.product-card img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:8px;
+}
+
+.product-card h3{
+margin:15px 0 10px;
+}
+
+.price{
+color:green;
+font-weight:bold;
+font-size:18px;
+}
+
+button{
+margin-top:10px;
+padding:10px 20px;
+border:none;
+background:#ff9800;
+color:white;
+cursor:pointer;
+border-radius:5px;
+font-size:15px;
+}
+
+button:hover{
+background:#e68900;
+}
+
+/* Footer */
+
+footer{
+margin-top:40px;
+background:rgba(0,0,0,0.8);
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+
+<script>
+function addToCart(product){
+alert(product + " added to cart");
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">ShopEasy</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="cart.html">Cart</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="products-section">
+
+<h2>Our Products</h2>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="images.1.jpg">
+<h3>Wireless Headphones</h3>
+<p class="price">$50</p>
+<button onclick="addToCart('Wireless Headphones')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images.2.jpg">
+<h3>Smart Watch</h3>
+<p class="price">$120</p>
+<button onclick="addToCart('Smart Watch')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images.3.jpg">
+<h3>Running Shoes</h3>
+<p class="price">$80</p>
+<button onclick="addToCart('Running Shoes')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images.4.jpg">
+<h3>Bluetooth Speaker</h3>
+<p class="price">$40</p>
+<button onclick="addToCart('Bluetooth Speaker')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images.5.jpg">
+<h3>Laptop Bag</h3>
+<p class="price">$30</p>
+<button onclick="addToCart('Laptop Bag')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images.6.jpg">
+<h3>Gaming Mouse</h3>
+<p class="price">$25</p>
+<button onclick="addToCart('Gaming Mouse')">Add to Cart</button>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 ShopEasy | Online Shopping Website</p>
+</footer>
+
+</body>
+</html>

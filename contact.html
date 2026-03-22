@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - ShopEasy</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:url("istockphoto-1458164457-612x612.jpg");
+background-size:cover;
+background-attachment:fixed;
+}
+
+/* Navigation Bar */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.8);
+color:white;
+padding:15px 40px;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-size:16px;
+}
+
+nav a:hover{
+color:#ff9800;
+}
+
+/* Contact Section */
+
+.contact-section{
+padding:60px;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.contact-container{
+background:white;
+padding:40px;
+border-radius:10px;
+width:400px;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.contact-container h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+/* Form */
+
+form{
+display:flex;
+flex-direction:column;
+}
+
+label{
+margin-top:10px;
+font-weight:bold;
+}
+
+input, textarea{
+padding:10px;
+margin-top:5px;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:14px;
+}
+
+textarea{
+resize:none;
+height:100px;
+}
+
+button{
+margin-top:20px;
+padding:12px;
+border:none;
+background:#ff9800;
+color:white;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#e68900;
+}
+
+/* Footer */
+
+footer{
+margin-top:40px;
+background:rgba(0,0,0,0.8);
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">ShopEasy</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="cart.html">Cart</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="contact-section">
+
+<div class="contact-container">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<label>Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Email</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Subject</label>
+<input type="text" placeholder="Enter subject">
+
+<label>Message</label>
+<textarea placeholder="Write your message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 ShopEasy | Online Shopping Website</p>
+
+</footer>
+
+</body>
+</html>
